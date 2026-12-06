@@ -30,20 +30,24 @@
 
 /* ===== Прижатие шапки и подвала к левому краю ===== */
 @media (min-width: 768px) {
-  header .container {
-    max-width: 100%;
-    margin-left: 0;
-    margin-right: 0;
-    padding-left: 16px;
-    padding-right: 16px;
+  header .container,
+  .bg-primary .container {
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    width: 100% !important;
   }
 
-  footer .container {
-    max-width: 100%;
-    margin-left: 0;
-    margin-right: 0;
-    padding-left: 16px;
-    padding-right: 16px;
-    text-align: left;
+  footer .container,
+  .bg-dark .container {
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    width: 100% !important;
+    text-align: left !important;
   }
 }
