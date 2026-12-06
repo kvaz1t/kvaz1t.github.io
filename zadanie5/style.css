@@ -1,9 +1,4 @@
-/* Задание 4: дополнительные стили поверх Bootstrap.
-   Сетка, отступы (margin/padding) и адаптивность реализованы
-   средствами Bootstrap: container, row, col, утилиты отступов,
-   классы order и компонент navbar. */
-
-/* Логотип: Mobile First — базовый размер для смартфонов */
+/* Задание 4: дополнительные стили поверх Bootstrap. */
 .logo {
   width: 52px;
   height: 52px;
@@ -17,7 +12,6 @@
   }
 }
 
-/* Размеры иллюстраций в списке ссылок */
 .link-image {
   width: 200px;
   max-width: 100%;
@@ -28,13 +22,25 @@
   max-width: 100%;
 }
 
-/* Строки-группы в таблице (объединённые ячейки colspan) */
 .data-table .group-row th {
   background: #dce6f2;
   color: #20476b;
 }
 
-/* Явное выравнивание текста в подвале по левому краю */
+/* Жесткое выравнивание подвала */
+footer {
+  display: block !important;
+}
 footer .container {
-  text-align: left;
+  display: flex !important;
+  justify-content: flex-start !important;
+  padding-left: 15px !important; /* Стандартный отступ Bootstrap */
+  padding-right: 15px !important;
+  max-width: 1320px !important; /* Максимальная ширина контейнера */
+  margin: 0 auto !important; /* Центрируем сам контейнер */
+  width: 100% !important;
+}
+footer p {
+  margin: 0 !important;
+  text-align: left !important;
 }
