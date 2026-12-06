@@ -27,19 +27,29 @@
   color: #20476b;
 }
 
-/* Жесткое выравнивание подвала */
-footer {
-  display: block !important;
+/* Жесткое выравнивание шапки и подвала к левому краю */
+header .container {
+  display: flex !important;
+  justify-content: flex-start !important;
+  padding-left: 16px !important;
+  padding-right: 16px !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  width: 100% !important;
 }
+
 footer .container {
   display: flex !important;
   justify-content: flex-start !important;
-  padding-left: 15px !important; /* Стандартный отступ Bootstrap */
-  padding-right: 15px !important;
-  max-width: 1320px !important; /* Максимальная ширина контейнера */
-  margin: 0 auto !important; /* Центрируем сам контейнер */
+  padding-left: 16px !important;
+  padding-right: 16px !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
   width: 100% !important;
 }
+
 footer p {
   margin: 0 !important;
   text-align: left !important;
