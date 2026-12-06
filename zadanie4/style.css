@@ -33,3 +33,21 @@
   background: #dce6f2;
   color: #20476b;
 }
+@media (min-width: 768px) {
+  header .container {
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  footer .container {
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 16px;
+    padding-right: 16px;
+    text-align: left;
+  }
+}
