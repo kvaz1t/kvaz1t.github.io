@@ -3,7 +3,7 @@
 
 function formatCost(cost) {
     return cost.toLocaleString('ru-RU') + ' ₽';
-}
+} 
 
 function initCalculator() {
     var quantityInput = document.getElementById('calc-quantity'),
