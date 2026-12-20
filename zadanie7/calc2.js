@@ -3,7 +3,7 @@
 
 function formatPrice(value) {
     return value.toLocaleString('ru-RU') + ' ₽';
-}
+} 
 
 function initServiceCalculator() {
     var typeInputs = document.querySelectorAll('input[name="service-type"]'),
