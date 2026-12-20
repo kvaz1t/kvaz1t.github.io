@@ -11,7 +11,7 @@ function initGallery() {
         currentPage = 0,
         itemsPerPage = 3,
         totalPages = 3,
-        resizeTimer = null,
+        resizeTimer = null, 
         i;
 
     function getItemsPerPage() {
