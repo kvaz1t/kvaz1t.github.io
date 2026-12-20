@@ -4,7 +4,7 @@
   object-fit: cover;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 768px) { 
   .logo {
     width: 64px;
     height: 64px;
