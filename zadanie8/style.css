@@ -1,0 +1,294 @@
+.logo {
+  width: 52px;
+  height: 52px;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) { 
+  .logo {
+    width: 64px;
+    height: 64px;
+  }
+}
+
+/* Размеры иллюстраций в списке ссылок */
+.link-image {
+  width: 200px;
+  max-width: 100%;
+}
+
+.map-image {
+  width: 400px;
+  max-width: 100%;
+}
+
+/* Строки-группы в таблице (объединённые ячейки colspan) */
+.data-table .group-row th {
+  background: #dce6f2;
+  color: #20476b;
+}
+
+/* ===== Прижатие шапки и подвала к левому краю ===== */
+@media (min-width: 768px) {
+  header .container,
+  .bg-primary .container {
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    width: 100% !important;
+  }
+
+  footer .container,
+  .bg-dark .container {
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    width: 100% !important;
+    text-align: left !important;
+  }
+}
+
+/* ===== Задание 7: горизонтальный слайдер ===== */
+.slider-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.slider-viewport {
+  overflow: hidden;
+  flex: 1 1 auto;
+  border-radius: 6px;
+}
+
+.slider-track {
+  display: flex;
+  width: 100%;
+  transition: transform 0.35s ease;
+}
+
+.slider-slide {
+  flex: 0 0 33.3333%;
+  max-width: 33.3333%;
+  padding: 0 6px;
+  box-sizing: border-box;
+}
+
+.slider-image {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border: 1px solid #b8c7dc;
+  border-radius: 4px;
+}
+
+.slider-arrow {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: #6c9bd2;
+  color: #ffffff;
+  border: 1px solid #3f6fa8;
+  border-radius: 4px;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.slider-arrow:hover:not(:disabled) {
+  background: #4f81bd;
+}
+
+.slider-arrow:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.slider-pager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.pager-dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pager-dot {
+  width: 14px;
+  height: 14px;
+  padding: 0;
+  border: 1px solid #3f6fa8;
+  border-radius: 50%;
+  background: #9bbbe6;
+  cursor: pointer;
+}
+
+.pager-dot.active {
+  background: #2c5d99;
+  transform: scale(1.15);
+}
+
+.pager-text {
+  font-size: 0.95rem;
+  color: #333333;
+}
+
+/* На смартфонах показываем 1 изображение на страницу */
+@media (max-width: 767.98px) {
+  .slider-slide {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .slider-image {
+    height: 240px;
+  }
+
+  .slider-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+  }
+  /* ===== Задание 8: модальная форма обратной связи ===== */
+.modal-open-body {
+  overflow: hidden;
+}
+
+.contact-fab {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1040;
+  border-radius: 50px;
+  padding: 12px 24px;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.contact-modal[hidden] {
+  display: none;
+}
+
+.contact-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.contact-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.contact-dialog {
+  position: relative;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 24px;
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.contact-close {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  background: none;
+  border: none;
+  font-size: 28px;
+  line-height: 1;
+  color: #555555;
+  cursor: pointer;
+}
+
+.contact-title {
+  font-size: 1.4rem;
+  margin-bottom: 16px;
+}
+
+.contact-field {
+  margin-bottom: 12px;
+}
+
+.contact-field label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+  color: #333333;
+}
+
+.contact-field input,
+.contact-field textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #bfc9d6;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+}
+
+.contact-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 12px 0;
+  font-size: 0.85rem;
+}
+
+.contact-status {
+  min-height: 22px;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+.contact-status.success {
+  color: #1c7c3c;
+}
+
+.contact-status.error {
+  color: #c0392b;
+}
+
+.contact-status.sending {
+  color: #555555;
+}
+
+@media (max-width: 576px) {
+  .contact-dialog {
+    padding: 16px;
+    max-height: 100vh;
+    height: 100%;
+    border-radius: 0;
+  }
+
+  .contact-field input,
+  .contact-field textarea {
+    font-size: 16px; /* предотвращает масштабирование на iOS */
+  }
+}
+}
