@@ -9,5 +9,5 @@
 - **Задание 4** — вёрстка на Bootstrap (сетка, mobile-first): https://kvaz1t.github.io/zadanie4/
 - **Задание 5** — калькулятор стоимости заказа на JavaScript: https://kvaz1t.github.io/zadanie5/
 - **Задание 6** — калькулятор стоимости услуги с динамическим пересчётом: https://kvaz1t.github.io/zadanie6/
-
+- **Задание 7** - https://kvaz1t.github.io/zadanie7/
 Каждая папка `zadanieN/` — самостоятельный снимок сайта на момент сдачи соответствующего задания.
