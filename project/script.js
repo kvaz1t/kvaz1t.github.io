@@ -11,23 +11,9 @@ function initProject() {
         FORM_ENDPOINT = 'https://formcarry.com/s/Mi0BR1UaumP',
         i;
 
-    if (navToggle && navList) {
-        navToggle.addEventListener('click', function () {
-            var isOpen = navList.classList.toggle('open');
-            navToggle.classList.toggle('open', isOpen);
-            navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-        });
-    }
-
-    for (i = 0; i < dropdownToggles.length; i += 1) {
-        dropdownToggles[i].addEventListener('click', function (event) {
-            var parent = event.currentTarget.parentNode,
-                menu = parent ? parent.querySelector('.dropdown-menu') : null;
-
-            if (menu) {
-                menu.classList.toggle('open');
-            }
-        });
+    
+    //1) Ввод новой версии файла тут
+    
     }
 
     if (!form) {
@@ -52,27 +38,7 @@ function initProject() {
             method: 'POST',
             headers: {
                 'Accept': 'application/json',
-                'Content-Type': 'application/json'
-            },
-            body: JSON.stringify(object)
-        })
-            .then(function (response) {
-                return response.json();
-            })
-            .then(function (result) {
-                if (result && (result.code === 200 || result.status === 'success')) {
-                    statusBox.textContent = 'Заявка успешно отправлена!';
-                    statusBox.className = 'form-status success';
-                    form.reset();
-                } else {
-                    statusBox.textContent = 'Ошибка отправки. Попробуйте ещё раз.';
-                    statusBox.className = 'form-status error';
-                }
-            })
-            .catch(function () {
-                statusBox.textContent = 'Ошибка сети. Попробуйте ещё раз.';
-                statusBox.className = 'form-status error';
-            })
+       // Ввод новой версии файла тут 
             .then(function () {
                 submitBtn.disabled = false;
             });
